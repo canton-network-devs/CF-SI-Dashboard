@@ -472,40 +472,65 @@
       "Institutional",
       "Developer education"
     ],
-    "segmentBasis": "VaultKit institutional vault product; dpm tooling merged upstream; Community Tech Partner",
+    "segmentBasis": "VaultKit institutional vault product; Git-based DAR dependencies released in dpm; QuickStart Uplift with Digital Asset; Community Tech Partner",
     "damlCertified": false,
-    "roles": "General Foundation member; Community Tech Partner; Dev Fund grantee (Git-based DAR dependencies for dpm); QuickStart Uplift proposal with Digital Asset; Service Provider on the Canton Network Ecosystem",
-    "strengths": "Institutional vaults, developer tooling, compliance",
-    "credibility": "Shipped production systems across several ecosystems including Ethereum, Solana, ZKsync, and Polkadot (Moonbeam)",
+    "roles": "General Foundation member; Service Provider on the Canton Network ecosystem; Community Tech Partner (forum developer support); Dev Fund grantee: Git-based DAR dependencies for dpm (delivered) and QuickStart Uplift with Digital Asset (in progress)",
+    "strengths": "Privacy, permissioning and auth for institutions (Prividium); stablecoin and tokenization infrastructure; Canton dev tooling (dpm, QuickStart); vaults; Daml design",
+    "credibility": "Blockchain engineering for regulated finance: Prividium with Matter Labs (Deutsche Bank, BitGo, Cari Network), Taurus custody AI toolkit, Tradable private credit, Solana vaults, Moonbeam. Circle partner, 35+ engagements, 40+ engineers",
     "demos": [
-      "Institutional vaults"
+      "Institutional vaults (VaultKit)",
+      "Git-based DAR dependencies in dpm",
+      "cn-quickstart on LocalNet"
     ],
     "sources": [
-      "https://github.com/canton-foundation/canton-dev-fund/pull/105",
-      "https://github.com/canton-foundation/canton-dev-fund/pull/926",
       "https://canton.foundation/about-the-foundation/",
+      "https://moonsonglabs.com/blog/moonsong-labs-joins-canton-ecosystem-launches-institutional-readiness-guide/",
+      "https://forum.canton.network/t/9038",
+      "https://github.com/canton-foundation/canton-dev-fund/pull/105",
+      "https://github.com/digital-asset/dpm/pull/311",
+      "https://github.com/digital-asset/dpm/releases/tag/1.1.0",
+      "https://docs.canton.network/appdev/modules/m5-environment-configuration#git-dars",
+      "https://moonsonglabs.com/blog/bringing-git-based-dar-dependencies-to-canton-s-package-manager/",
+      "https://www.youtube.com/playlist?list=PLUInwJaKIpnE",
+      "https://github.com/Moonsong-Labs/dpm-git-links-demo",
+      "https://github.com/canton-foundation/canton-dev-fund/issues/668",
+      "https://github.com/canton-foundation/canton-dev-fund/pull/926",
+      "https://github.com/digital-asset/cn-quickstart/pull/405",
+      "https://github.com/Moonsong-Labs/cn-quickstart",
       "https://vaults.moonsonglabs.dev/demo",
       "https://github.com/Moonsong-Labs/canton-vaults",
-      "https://moonsonglabs.com/blog/moonsong-labs-joins-canton-ecosystem-launches-institutional-readiness-guide/"
+      "https://moonbeam.network/about",
+      "https://partners.circle.com/partner/moonsong-labs",
+      "https://moonsonglabs.com/casestudy/demonstrating-a-baseline-for-building-advanced-financial-applications-on-canton/",
+      "https://moonsonglabs.com/casestudy/building-prividium-how-moonsong-and-matter-labs-engineered-onchain-privacy-for-institutions/",
+      "https://moonsonglabs.com/casestudy/taurus-protect/",
+      "https://moonsonglabs.com/casestudy/tradable/",
+      "https://moonsonglabs.com/casestudy/moonbeam/",
+      "https://moonsonglabs.com/casestudy/dynamic-strategy-management-for-solana-metavaults/"
     ],
     "projects": [
       {
-        "name": "VaultKit",
+        "name": "Git-Based DAR Dependencies for dpm (GitLinks)",
+        "stage": "Live / Mainnet",
+        "timeline": "Nov 2026",
+        "description": "Dev Fund grant. dpm can pull DARs straight from Git, pinned to a tag or commit. Released in Digital Asset's dpm 1.1, documented on docs.canton.network, used by Walnut and BitDynamics"
+      },
+      {
+        "name": "QuickStart Uplift",
         "stage": "Building",
-        "timeline": "",
-        "description": "Lets institutions launch and run vaults on Canton: Daml contracts, APIs, console"
+        "timeline": "Nov 2026 - 2027",
+        "description": "Dev Fund grant with Digital Asset to modernize cn-quickstart: newer Canton and Splice versions, simpler LocalNet setup, Node.js tooling and CLI. Changes land upstream in digital-asset/cn-quickstart"
+      },
+      {
+        "name": "VaultKit",
+        "stage": "Delivered demo / POC",
+        "description": "Lets institutions launch and run vaults on Canton on their own infrastructure: Daml contracts, APIs, console"
       },
       {
         "name": "Canton Vaults Patterns",
         "stage": "Delivered demo / POC",
         "timeline": "Sep 2026",
-        "description": "Open-source Daml vault patterns: KYB access, pluggable fees & private logic"
-      },
-      {
-        "name": "Git-Based DAR Dependencies for dpm",
-        "stage": "Delivered demo / POC",
-        "timeline": "Oct 2026",
-        "description": "Dev Fund grant; merged into Digital Asset's dpm"
+        "description": "Open-source Daml vault patterns: KYB access, pluggable fees and private logic"
       },
       {
         "name": "Private Stablecoin",
